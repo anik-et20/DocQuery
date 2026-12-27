@@ -1,0 +1,22 @@
+{
+  "pdf_file": "BTech.pdf",
+  "file_hash": "ec2e6281ac73f0f91ef81895803fddb172c89231ed7f104b18b2843b17346eba",
+  "chunks": 299,
+  "chunk_size": "60-80 words",
+  "embedding_build_time_seconds": 33.8,
+  "memory": {
+    "python_rss_gb": 0.033,
+    "ollama_loaded_gb": 2.837,
+    "total_gb": 2.87,
+    "ollama_models": [
+      {
+        "model": "granite4.2:3b",
+        "size_gb": 2.475
+      },
+      {
+        "model": "nomic-embed-text:latest",
+        "size_gb": 0.363
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+item,qwen3.5:2b
+accuracy_percent,60.0
+easy_accuracy_percent,80.0
+hard_accuracy_percent,20.0
+absent_accuracy_percent,100.0
+made_up_percent,0.0
+average_time_seconds,16.85
+questions_with_errors,0
+memory_used_gb,2.603

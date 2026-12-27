@@ -1,0 +1,11 @@
+item,before,after
+change_made,BM25,Embeddings (nomic-embed-text)
+model,granite4.2:3b,granite4.2:3b
+chunk_size,120-150 words,120-150 words
+accuracy_percent,44.0,52.0
+easy_accuracy_percent,70.0,70.0
+hard_accuracy_percent,10.0,10.0
+absent_accuracy_percent,60.0,100.0
+made_up_percent,0.0,0.0
+average_time_seconds,31.21,29.43
+memory_used_gb,2.508,2.85

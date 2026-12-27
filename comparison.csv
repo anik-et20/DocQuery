@@ -1,0 +1,9 @@
+item,BM25 120-150 words,Embeddings 120-150 words,Embeddings 60-80 words
+accuracy_percent,52.0,64.0,64.0
+easy_accuracy_percent,70.0,80.0,80.0
+hard_accuracy_percent,20.0,30.0,40.0
+absent_accuracy_percent,80.0,100.0,80.0
+made_up_percent,4.0,0.0,4.0
+questions_with_errors,0,0,0
+average_time_seconds_answered,33.12,31.68,32.18
+memory_used_gb,2.508,2.85,2.87

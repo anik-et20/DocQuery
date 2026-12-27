@@ -1,0 +1,37 @@
+{
+  "pdf_file": "B.-Tech-AI-DS_-Course-Curriculum_as-per-NBA.pdf",
+  "file_hash": "ec2e6281ac73f0f91ef81895803fddb172c89231ed7f104b18b2843b17346eba",
+  "pages": 88,
+  "chunks": 178,
+  "model": "granite4.2:3b",
+  "embed_model": "nomic-embed-text",
+  "chunk_size": "120-150 words",
+  "top_k": 4,
+  "embedding_build_time_seconds": 35.124,
+  "memory_before": {
+    "python_rss_gb": 0.033,
+    "ollama_loaded_gb": 2.475,
+    "total_gb": 2.508,
+    "ollama_models": [
+      {
+        "model": "granite4.2:3b",
+        "size_gb": 2.475
+      }
+    ]
+  },
+  "memory_after": {
+    "python_rss_gb": 0.013,
+    "ollama_loaded_gb": 2.837,
+    "total_gb": 2.85,
+    "ollama_models": [
+      {
+        "model": "granite4.2:3b",
+        "size_gb": 2.475
+      },
+      {
+        "model": "nomic-embed-text:latest",
+        "size_gb": 0.363
+      }
+    ]
+  }
+}
